@@ -1,0 +1,16 @@
+name: pcb-inspection-tfg
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - pip
+  - pip:
+      - matplotlib>=3.8
+      - numpy>=1.26
+      - opencv-python>=4.9
+      - pandas>=2.2
+      - pyrealsense2>=2.55
+      - PyYAML>=6.0
+      - scipy>=1.12
+      - tqdm>=4.67
+      - ultralytics>=8.0
